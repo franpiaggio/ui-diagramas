@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How a rate limit works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-sky" style="width:1080px; height:1180px">
+  <header class="dg-header">
+    <h1 class="t-title">How a rate limit works</h1>
+    <p class="dg-counter t-counter">Limits</p>
+    <p class="t-subtitle">Requests over the limit get an error</p>
+  </header>
+  <div class="dg-box dg-queue is-active" style="position:absolute; left:350px; top:350px"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div>
+  <p class="t-label" style="position:absolute; left:756px; top:376px; width:260px; text-align:left">Requests</p>
+  <div class="dg-shape is-main t-agent" style="position:absolute; left:385px; top:535px; width:310px; height:250px">
+    <svg width="310" height="250" aria-hidden="true"><path class="dg-face" d="M137.9 13.8 Q155.0 0.0 172.1 13.8 L292.9 111.2 Q310.0 125.0 292.9 138.8 L172.1 236.2 Q155.0 250.0 137.9 236.2 L17.1 138.8 Q0.0 125.0 17.1 111.2 Z"/></svg>
+    <span>Under the<br>limit?</span>
+  </div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:810px; top:601px">429<br>Try later</div>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:410px; top:890px; width:260px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <p class="t-note" style="position:absolute; left:700px; top:604px; width:100px; text-align:center">No</p>
+  <p class="t-note" style="position:absolute; left:566px; top:806px; width:110px; text-align:left">Yes</p>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:74px; top:568px; width:208px">Counter</div>
+  <svg class="dg-arrows" width="1080" height="1180" role="img" aria-label="Every request is counted. Under the limit it goes to the API, over the limit it gets a 429">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M540 458.1 L540 520.9"/>
+      <path d="M708.1 660 L795.9 660"/>
+      <path d="M540 797.1 L540 875.9"/>
+      <path d="M294 660 L371 660"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

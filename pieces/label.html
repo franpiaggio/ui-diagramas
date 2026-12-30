@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Label</title>
+<link rel="stylesheet" href="../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:1080px; height:330px">
+  <div class="dg-box dg-panel" style="position:absolute; left:110px; top:40px; width:300px; height:170px; gap:var(--gap-dots); padding:16px">
+    <div class="dg-row is-active"></div>
+    <div class="dg-row is-main"></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:110px; top:234px; width:300px; text-align:center">Notes</p>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:700px; top:40px; width:170px; height:170px">Reader</div>
+  <p class="t-note" style="position:absolute; left:470px; top:54px; width:180px; text-align:center">Sends</p>
+  <svg class="dg-arrows" width="1080" height="330" role="img" aria-label="From the notes to the reader">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M419.5 122.8 Q552.1 78.9 688.1 113.4"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

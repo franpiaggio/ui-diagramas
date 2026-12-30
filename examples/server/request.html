@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Loading a page</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-green" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">Loading a page</h1>
+    <p class="dg-counter t-counter">HTTP</p>
+    <p class="t-subtitle">What happens after you type an address</p>
+  </header>
+  <div class="dg-box dg-window" style="position:absolute; left:80px; top:350px; width:400px; height:230px">
+    <div class="dg-window-bar"><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i></div><div style="flex:1; display:flex; flex-direction:column; gap:12px; padding:18px 22px 20px"><div class="dg-row is-active"></div><div class="dg-row"></div></div>
+  </div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:772px; top:376px">DNS</div>
+  <div class="dg-box dg-circle dg-circle-lg is-active t-node" style="position:absolute; left:170px; top:740px">Load<br>balancer</div>
+  <div class="dg-box dg-server is-main" style="position:absolute; left:750px; top:762px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:768px; top:1070px">Data</div>
+  <p class="t-note" style="position:absolute; left:500px; top:340px; width:260px; text-align:center">Where is it?</p>
+  <p class="t-note" style="position:absolute; left:500px; top:560px; width:260px; text-align:center">At this IP</p>
+  <p class="t-note" style="position:absolute; left:130px; top:1040px; width:440px; text-align:center">The answer goes back<br>the same way</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The browser asks DNS for the address and sends the request to the load balancer, which picks an API, which reads the data">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M489.8 426.6 Q620.7 383.2 760.4 426.9"/>
+      <path d="M760 503.1 Q620.8 544.8 493.7 503.3"/>
+      <path d="M280 592 L280 725.9"/>
+      <path d="M400.2 847.8 Q569.7 812 735.7 838.3"/>
+      <path d="M860 920.1 L860 1055.8"/>
+    </g>
+  </svg>
+  <span class="dg-step t-chip" style="left:622px; top:406px">1</span>
+  <span class="dg-step t-chip" style="left:622px; top:524px">2</span>
+  <span class="dg-step t-chip" style="left:280px; top:656px">3</span>
+  <span class="dg-step t-chip" style="left:566px; top:831px">4</span>
+  <span class="dg-step t-chip" style="left:860px; top:984px">5</span>
+</div>
+</body>
+</html>

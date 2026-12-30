@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UV coordinates</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-pink" style="width:1080px; height:1080px">
+  <header class="dg-header">
+    <h1 class="t-title">UV coordinates</h1>
+    <p class="dg-counter t-counter">Shaders</p>
+    <p class="t-subtitle">Two numbers per pixel, both from 0 to 1</p>
+  </header>
+  <div class="dg-box dg-grid is-uv" style="position:absolute; left:84px; top:350px; width:470px; height:470px; --n:8"><i style="--u:.062; --v:.938"></i><i style="--u:.188; --v:.938"></i><i style="--u:.312; --v:.938"></i><i style="--u:.438; --v:.938"></i><i style="--u:.562; --v:.938"></i><i style="--u:.688; --v:.938"></i><i style="--u:.812; --v:.938"></i><i style="--u:.938; --v:.938"></i><i style="--u:.062; --v:.812"></i><i style="--u:.188; --v:.812"></i><i style="--u:.312; --v:.812"></i><i style="--u:.438; --v:.812"></i><i style="--u:.562; --v:.812"></i><i style="--u:.688; --v:.812"></i><i style="--u:.812; --v:.812"></i><i style="--u:.938; --v:.812"></i><i style="--u:.062; --v:.688"></i><i style="--u:.188; --v:.688"></i><i style="--u:.312; --v:.688"></i><i style="--u:.438; --v:.688"></i><i style="--u:.562; --v:.688"></i><i style="--u:.688; --v:.688"></i><i style="--u:.812; --v:.688"></i><i style="--u:.938; --v:.688"></i><i style="--u:.062; --v:.562"></i><i style="--u:.188; --v:.562"></i><i style="--u:.312; --v:.562"></i><i style="--u:.438; --v:.562"></i><i style="--u:.562; --v:.562"></i><i class="on" style="--u:.688; --v:.562"></i><i style="--u:.812; --v:.562"></i><i style="--u:.938; --v:.562"></i><i style="--u:.062; --v:.438"></i><i style="--u:.188; --v:.438"></i><i style="--u:.312; --v:.438"></i><i style="--u:.438; --v:.438"></i><i style="--u:.562; --v:.438"></i><i style="--u:.688; --v:.438"></i><i style="--u:.812; --v:.438"></i><i style="--u:.938; --v:.438"></i><i style="--u:.062; --v:.312"></i><i style="--u:.188; --v:.312"></i><i style="--u:.312; --v:.312"></i><i style="--u:.438; --v:.312"></i><i style="--u:.562; --v:.312"></i><i style="--u:.688; --v:.312"></i><i style="--u:.812; --v:.312"></i><i style="--u:.938; --v:.312"></i><i style="--u:.062; --v:.188"></i><i style="--u:.188; --v:.188"></i><i style="--u:.312; --v:.188"></i><i style="--u:.438; --v:.188"></i><i style="--u:.562; --v:.188"></i><i style="--u:.688; --v:.188"></i><i style="--u:.812; --v:.188"></i><i style="--u:.938; --v:.188"></i><i style="--u:.062; --v:.062"></i><i style="--u:.188; --v:.062"></i><i style="--u:.312; --v:.062"></i><i style="--u:.438; --v:.062"></i><i style="--u:.562; --v:.062"></i><i style="--u:.688; --v:.062"></i><i style="--u:.812; --v:.062"></i><i style="--u:.938; --v:.062"></i></div>
+  <p class="t-note" style="position:absolute; left:84px; top:834px; width:120px; text-align:left">0, 0</p>
+  <p class="t-note" style="position:absolute; left:434px; top:834px; width:120px; text-align:right">1, 0</p>
+  <p class="t-note" style="position:absolute; left:434px; top:300px; width:120px; text-align:right">1, 1</p>
+  <div class="dg-box dg-card is-main t-node" style="position:absolute; left:716px; top:350px; width:284px; height:130px">U 0.69<br>V 0.56</div>
+  <p class="t-label" style="position:absolute; left:640px; top:560px; width:360px; text-align:left">U goes across</p>
+  <div class="dg-box dg-ramp is-uv" style="position:absolute; left:640px; top:612px; width:360px"><i style="--u:0"></i><i style="--u:.143"></i><i style="--u:.286"></i><i style="--u:.429"></i><i style="--u:.571"></i><i style="--u:.714"></i><i style="--u:.857"></i><i style="--u:1"></i></div>
+  <p class="t-label" style="position:absolute; left:640px; top:734px; width:360px; text-align:left">V goes up</p>
+  <div class="dg-box dg-ramp is-uv" style="position:absolute; left:640px; top:786px; width:360px"><i style="--v:0"></i><i style="--v:.143"></i><i style="--v:.286"></i><i style="--v:.429"></i><i style="--v:.571"></i><i style="--v:.714"></i><i style="--v:.857"></i><i style="--v:1"></i></div>
+  <div class="dg-box dg-code" style="position:absolute; left:84px; top:908px; width:912px">
+    <div class="dg-code-lines t-code" style="text-align:center"><span>vec2 uv = gl_FragCoord.xy / resolution;</span></div>
+  </div>
+  <svg class="dg-arrows" width="1080" height="1080" role="img" aria-label="One pixel of the grid and its two coordinates">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M424.6 551.7 Q558.9 386.4 702.1 410.1"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Signing in</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-sky" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">Signing in</h1>
+    <p class="dg-counter t-counter">Sequence</p>
+    <p class="t-subtitle">The calls between each part, in order</p>
+  </header>
+  <div style="position:absolute; left:198.5px; top:440px; width:3px; height:820px; background:var(--rule)"></div>
+  <div style="position:absolute; left:538.5px; top:440px; width:3px; height:820px; background:var(--rule)"></div>
+  <div style="position:absolute; left:878.5px; top:440px; width:3px; height:820px; background:var(--rule)"></div>
+  <div class="dg-box dg-card is-pink t-node" style="position:absolute; left:75px; top:340px; width:250px; height:104px">Browser</div>
+  <div class="dg-box dg-card is-main t-node" style="position:absolute; left:415px; top:340px; width:250px; height:104px">API</div>
+  <div class="dg-box dg-card is-yellow t-node" style="position:absolute; left:755px; top:340px; width:250px; height:104px">Database</div>
+  <p class="t-note" style="position:absolute; left:220px; top:498px; width:300px; text-align:center">Email, password</p>
+  <p class="t-note" style="position:absolute; left:560px; top:640px; width:300px; text-align:center">Find the user</p>
+  <p class="t-note" style="position:absolute; left:560px; top:782px; width:300px; text-align:center">User, hash</p>
+  <p class="t-note" style="position:absolute; left:220px; top:1066px; width:300px; text-align:center">Session cookie</p>
+  <p class="t-note" style="position:absolute; left:700px; top:934px; width:320px; text-align:left">Compare<br>the hash</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The browser sends an email and a password, the API finds the user in the database, compares the hash and returns a session cookie">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M210.1 556 L525.7 556"/>
+      <path d="M550.1 698 L865.7 698"/>
+      <path d="M869.9 840 L554.3 840"/>
+      <path d="M550.3 930.1 C686.4 933.6 686.7 1006.2 556.3 1009.9"/>
+      <path d="M529.9 1124 L214.3 1124"/>
+    </g>
+  </svg>
+  <span class="dg-step t-chip" style="left:200px; top:556px">1</span>
+  <span class="dg-step t-chip" style="left:540px; top:698px">2</span>
+  <span class="dg-step t-chip" style="left:880px; top:840px">3</span>
+  <span class="dg-step t-chip" style="left:540px; top:930px">4</span>
+  <span class="dg-step t-chip" style="left:540px; top:1124px">5</span>
+</div>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Data model of a shop</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-sky" style="width:1080px; height:1180px">
+  <header class="dg-header">
+    <h1 class="t-title">Data model of a shop</h1>
+    <p class="dg-counter t-counter">Database</p>
+    <p class="t-subtitle">Four tables and how they relate</p>
+  </header>
+  <div class="dg-entity" style="position:absolute; left:80px; top:340px; width:380px">
+    <div class="dg-box dg-module-head is-violet t-node">Customer</div>
+    <div class="dg-box dg-module-body t-card"><div class="dg-entity-row"><span>ID</span><span>UUID</span></div><div class="dg-entity-row"><span>Email</span><span>Text</span></div></div>
+  </div>
+  <div class="dg-entity" style="position:absolute; left:620px; top:340px; width:380px">
+    <div class="dg-box dg-module-head is-main t-node">Order</div>
+    <div class="dg-box dg-module-body t-card"><div class="dg-entity-row"><span>ID</span><span>UUID</span></div><div class="dg-entity-row"><span>Customer</span><span>ID</span></div><div class="dg-entity-row"><span>Paid at</span><span>Date</span></div></div>
+  </div>
+  <div class="dg-entity" style="position:absolute; left:620px; top:800px; width:380px">
+    <div class="dg-box dg-module-head is-yellow t-node">Order line</div>
+    <div class="dg-box dg-module-body t-card"><div class="dg-entity-row"><span>Order</span><span>ID</span></div><div class="dg-entity-row"><span>Product</span><span>ID</span></div><div class="dg-entity-row"><span>Quantity</span><span>Number</span></div></div>
+  </div>
+  <div class="dg-entity" style="position:absolute; left:80px; top:800px; width:380px">
+    <div class="dg-box dg-module-head is-green t-node">Product</div>
+    <div class="dg-box dg-module-body t-card"><div class="dg-entity-row"><span>ID</span><span>UUID</span></div><div class="dg-entity-row"><span>Name</span><span>Text</span></div><div class="dg-entity-row"><span>Price</span><span>Number</span></div></div>
+  </div>
+  <p class="t-note" style="position:absolute; left:474px; top:334px; width:80px; text-align:left">One</p>
+  <p class="t-note" style="position:absolute; left:510px; top:400px; width:96px; text-align:right">Many</p>
+  <p class="t-note" style="position:absolute; left:832px; top:640px; width:90px; text-align:left">One</p>
+  <p class="t-note" style="position:absolute; left:832px; top:744px; width:120px; text-align:left">Many</p>
+  <p class="t-note" style="position:absolute; left:474px; top:794px; width:80px; text-align:left">One</p>
+  <p class="t-note" style="position:absolute; left:510px; top:860px; width:96px; text-align:right">Many</p>
+  <svg class="dg-arrows" width="1080" height="1180" role="img" aria-label="A customer has many orders, an order has many lines, a product shows up in many lines">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M470.1 384 L605.8 384"/>
+      <path d="M810 642.1 L810 786"/>
+      <path d="M470.1 844 L605.8 844"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

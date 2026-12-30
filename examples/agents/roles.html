@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What each agent does</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-violet" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">What each agent does</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">All four read the same notes</p>
+  </header>
+  <div class="dg-box dg-panel" style="position:absolute; left:390px; top:336px; width:300px; height:200px; gap:var(--gap-dots); padding:16px">
+    <div class="dg-row is-active"></div>
+    <div class="dg-row is-main"></div>
+    <div class="dg-row is-active"></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:724px; top:414px; width:260px; text-align:left">Notes</p>
+  <div class="dg-agent is-green is-flower looks-up looks-right" style="position:absolute; left:80px; top:656px">
+    <div class="dg-box dg-agent-body t-agent">Patterns</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-agent is-yellow is-cookie looks-up looks-right" style="position:absolute; left:322px; top:656px">
+    <div class="dg-box dg-agent-body t-agent">Lab</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-agent is-main looks-down" style="position:absolute; left:566px; top:656px">
+    <div class="dg-box dg-agent-body t-agent">Writer</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-agent is-pink is-round looks-up looks-left" style="position:absolute; left:808px; top:656px">
+    <div class="dg-box dg-agent-body t-agent">Ask</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:80px; top:934px; width:192px; min-width:0">Themes<br>that repeat</div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:322px; top:934px; width:192px; min-width:0">Small<br>experiments</div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:566px; top:934px; width:192px; min-width:0">First<br>drafts</div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:808px; top:934px; width:192px; min-width:0">Answers</div>
+  <div class="dg-box dg-circle is-main t-node" style="position:absolute; left:574px; top:1120px">Review</div>
+  <p class="t-note" style="position:absolute; left:120px; top:1170px; width:430px; text-align:right">Weak drafts<br>go back for a rewrite</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="From the notes to four agents, and from each agent to its result. Drafts go through a review and can come back">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M540 550 L540 562.9 Q540 590.9 512 590.9 L204 590.9 Q176 590.9 176 618.9 L176 636"/>
+      <path d="M540 550 L540 562.9 Q540 590.9 512 590.9 L446 590.9 Q418 590.9 418 618.9 L418 636"/>
+      <path d="M540 550 L540 562.9 Q540 590.9 568 590.9 L634 590.9 Q662 590.9 662 618.9 L662 636"/>
+      <path d="M540 550 L540 562.9 Q540 590.9 568 590.9 L876 590.9 Q904 590.9 904 618.9 L904 636"/>
+      <path d="M176 865 L176 924.9"/>
+      <path d="M418 865 L418 924.9"/>
+      <path d="M662 865 L662 924.9"/>
+      <path d="M904 865 L904 924.9"/>
+      <path d="M608.5 1061.6 Q585 1092.3 603.6 1125.5"/>
+      <path d="M720.4 1125.5 Q738.9 1092.6 715.7 1063.5"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

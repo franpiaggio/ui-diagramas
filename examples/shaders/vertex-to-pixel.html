@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How a triangle is drawn</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-pink" style="width:1080px; height:1080px">
+  <header class="dg-header">
+    <h1 class="t-title">How a triangle is drawn</h1>
+    <p class="dg-counter t-counter">WebGL</p>
+    <p class="t-subtitle">The steps from three vertices to pixels</p>
+  </header>
+  <div class="dg-box" style="position:absolute; left:80px; top:356px; width:230px; height:230px; border-radius:var(--radius-panel)"></div>
+  <p class="t-label" style="position:absolute; left:60px; top:614px; width:270px; text-align:center">3 vertices</p>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:442px; top:373px; width:196px; height:196px">Vertex<br>shader</div>
+  <div class="dg-box dg-grid is-active" style="position:absolute; left:770px; top:356px; width:230px; height:230px; --n:8"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i class="on" style="--v:1"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="t-note" style="position:absolute; left:322px; top:392px; width:120px; text-align:center">Places</p>
+  <p class="t-note" style="position:absolute; left:644px; top:392px; width:120px; text-align:center">Covers</p>
+  <p class="t-label" style="position:absolute; left:560px; top:614px; width:290px; text-align:right">Pixels to fill</p>
+  <div class="dg-box dg-circle dg-circle-lg is-main t-node" style="position:absolute; left:775px; top:734px">Fragment<br>shader</div>
+  <div class="dg-box dg-window" style="position:absolute; left:80px; top:700px; width:520px; height:270px">
+    <div class="dg-window-bar"><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i></div>
+  </div>
+  <div class="dg-grid is-mixed" style="position:absolute; left:240px; top:771px; width:200px; height:182px; --n:8; padding:0; gap:4px; border-radius:0"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--a:.896; --b:.999"></i><i class="on" style="--a:.896; --b:.001"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--a:.774; --b:.909"></i><i class="on" style="--a:.774; --b:.091"></i><i></i><i></i><i></i><i></i><i></i><i class="on" style="--a:.546; --b:1"></i><i class="on" style="--a:.585; --b:.723"></i><i class="on" style="--a:.585; --b:.277"></i><i class="on" style="--a:.546; --b:0"></i><i></i><i></i><i></i><i></i><i class="on" style="--a:.396; --b:.96"></i><i class="on" style="--a:.396; --b:.653"></i><i class="on" style="--a:.396; --b:.347"></i><i class="on" style="--a:.396; --b:.04"></i><i></i><i></i><i></i><i class="on" style="--a:.195; --b:1"></i><i class="on" style="--a:.208; --b:.851"></i><i class="on" style="--a:.208; --b:.617"></i><i class="on" style="--a:.208; --b:.383"></i><i class="on" style="--a:.208; --b:.149"></i><i class="on" style="--a:.195; --b:0"></i><i></i><i></i><i class="on" style="--a:.019; --b:.972"></i><i class="on" style="--a:.019; --b:.783"></i><i class="on" style="--a:.019; --b:.594"></i><i class="on" style="--a:.019; --b:.406"></i><i class="on" style="--a:.019; --b:.217"></i><i class="on" style="--a:.019; --b:.028"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="t-note" style="position:absolute; left:618px; top:758px; width:140px; text-align:center">Colors</p>
+  <svg class="dg-arrows" width="1080" height="1080" role="img" aria-label="The three vertices go through the vertex shader and become pixels, the fragment shader colors them and they reach the screen">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M319 466.4 Q373.8 440.3 428.7 462"/>
+      <path d="M647 466.4 Q701.8 440.3 756.7 462"/>
+      <path d="M885 596.1 L885 720"/>
+      <path d="M765.4 832.6 Q690 807.3 615.5 830.8"/>
+    </g>
+    <path d="M195 408 L132 526 H258 Z"/><circle style="fill:var(--coral)" cx="195" cy="408" r="17"/><circle style="fill:var(--yellow)" cx="132" cy="526" r="17"/><circle style="fill:var(--main)" cx="258" cy="526" r="17"/>
+  </svg>
+</div>
+</body>
+</html>

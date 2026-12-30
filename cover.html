@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UI Diagramas</title>
+<link rel="stylesheet" href="css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:960px; height:288px">
+  <h1 class="t-title" style="position:absolute; left:48px; top:38px">UI<br>Diagramas</h1>
+  <p class="t-note" style="position:absolute; left:51px; top:222px; font-size:19px; line-height:24px">Drawings that explain how something works</p>
+  <div class="dg-box" style="position:absolute; left:512px; top:51px; width:186px; height:186px; border-radius:var(--radius-panel); display:grid; grid-template-columns:repeat(4, auto); gap:6px; place-content:center"><i class="dg-dot is-violet"></i><i class="dg-dot is-yellow"></i><i class="dg-dot is-sky"></i><i class="dg-dot is-pink"></i><i class="dg-dot is-green"></i><i class="dg-dot is-coral"></i><i class="dg-dot is-main"></i><i class="dg-dot is-yellow"></i><i class="dg-dot is-sky"></i><i class="dg-dot is-pink"></i><i class="dg-dot is-violet"></i><i class="dg-dot is-green"></i><i class="dg-dot is-coral"></i><i class="dg-dot is-green"></i><i class="dg-dot is-yellow"></i><i class="dg-dot is-violet"></i></div>
+  <div class="dg-agent is-main looks-left" style="position:absolute; left:772px; top:51px; width:140px; height:186px">
+    <div class="dg-box dg-agent-body t-agent" style="border-radius:52px">Agent</div>
+    <div class="dg-box dg-agent-head" style="gap:20px"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <svg class="dg-arrows" width="960" height="288" aria-hidden="true">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M708 144 H760"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

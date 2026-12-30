@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Adding more servers</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-sky" style="width:1200px; height:675px">
+  <header class="dg-header" style="left:64px; top:48px">
+    <h1 class="t-title">Adding more servers</h1>
+  </header>
+  <div style="position:absolute; left:388px; top:190px; width:3px; height:425px; background:var(--rule)"></div>
+  <p class="t-label" style="position:absolute; left:40px; top:186px; width:330px; text-align:center">Before</p>
+  <p class="t-label" style="position:absolute; left:430px; top:186px; width:730px; text-align:center">After</p>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:105px; top:250px; width:200px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:131px; top:478px; width:148px; height:150px">Data</div>
+  <div class="dg-box dg-circle is-main t-agent" style="position:absolute; left:426px; top:331px; width:198px; height:198px">Balancer</div>
+  <div class="dg-box dg-server dg-server-sm is-active" style="position:absolute; left:720px; top:240px; width:180px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-server dg-server-sm is-active" style="position:absolute; left:720px; top:370px; width:180px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-server dg-server-sm is-active" style="position:absolute; left:720px; top:500px; width:180px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:1000px; top:352px; width:148px; height:160px">Data</div>
+  <svg class="dg-arrows" width="1200" height="675" role="img" aria-label="Before, one server with its database. After, a load balancer splits the traffic between three servers that share the database">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M205 407 L205 469"/>
+      <path d="M598.5 350.2 Q641.7 301.5 706 294.8"/>
+      <path d="M636 430 L705.9 430"/>
+      <path d="M598.9 509.3 Q642 552.9 706 559.2"/>
+      <path d="M909.8 296.5 Q967.2 312.6 998.5 357.6"/>
+      <path d="M910.1 430 L986 430"/>
+      <path d="M910.1 558.3 Q966.9 547.4 998.1 508.1"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

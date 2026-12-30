@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>What is in a scene</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-pink" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">What is in a scene</h1>
+    <p class="dg-counter t-counter">Three.js</p>
+    <p class="t-subtitle">The renderer needs a scene and a camera</p>
+  </header>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:200px; top:350px">Camera</div>
+  <div class="dg-box dg-circle dg-circle-lg is-main t-node" style="position:absolute; left:680px; top:330px">Renderer</div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:452px; top:600px">Scene</div>
+  <div class="dg-box dg-card is-yellow t-card" style="position:absolute; left:80px; top:880px; width:220px">Light</div>
+  <div class="dg-box dg-card is-active t-card" style="position:absolute; left:430px; top:880px; width:220px">Mesh</div>
+  <div class="dg-box dg-card is-pink t-card" style="position:absolute; left:780px; top:880px; width:220px">Group</div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:230px; top:1120px; width:240px">Geometry</div>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:610px; top:1120px; width:240px">Material</div>
+  <p class="t-note" style="position:absolute; left:170px; top:1250px; width:360px; text-align:center">The shape</p>
+  <p class="t-note" style="position:absolute; left:550px; top:1250px; width:360px; text-align:center">The surface</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The camera and the scene go to the renderer. The scene holds lights, meshes and groups, and each mesh has a geometry and a material">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M386 438 L665.8 438"/>
+      <path d="M627.9 628.6 Q724.6 614.2 766.1 560.3"/>
+      <path d="M540 788 L540 797 Q540 825 512 825 L218 825 Q190 825 190 853 L190 866"/>
+      <path d="M540 788.1 L540 865.9"/>
+      <path d="M540 788 L540 797 Q540 825 568 825 L862 825 Q890 825 890 853 L890 866"/>
+      <path d="M540 1010 L540 1027.7 Q540 1055.7 512 1055.7 L378 1055.7 Q350 1055.7 350 1083.7 L350 1106"/>
+      <path d="M540 1010 L540 1027.7 Q540 1055.7 568 1055.7 L702 1055.7 Q730 1055.7 730 1083.7 L730 1106"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

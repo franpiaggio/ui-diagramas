@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sorting notes</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-violet" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">Sorting notes</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">Each note is read and filed under a topic</p>
+  </header>
+  <div class="dg-box dg-panel" style="position:absolute; left:80px; top:350px; width:400px; height:440px">
+    <div class="dg-row dg-row-post is-active"><i class="dg-dot"></i><i class="dg-line" style="width:180px"></i></div>
+    <div class="dg-row dg-row-post is-paper"><i class="dg-dot"></i><i class="dg-line dg-line-empty" style="width:130px"></i></div>
+    <div class="dg-row dg-row-post is-main"><i class="dg-dot"></i><i class="dg-line" style="width:200px"></i></div>
+    <div class="dg-row dg-row-post is-active"><i class="dg-dot"></i><i class="dg-line" style="width:150px"></i></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:80px; top:814px; width:400px; text-align:center">Loose notes</p>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:712px; top:362px">Reader</div>
+  <div class="dg-box dg-circle is-main t-node" style="position:absolute; left:712px; top:646px">Sorter</div>
+  <div class="dg-box dg-shelf" style="position:absolute; left:80px; top:918px; width:920px; height:262px">
+    <div class="dg-shelf-col is-active"><div class="dg-chip t-chip">Ideas</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+    <div class="dg-shelf-col is-main"><div class="dg-chip t-chip">Code</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+    <div class="dg-shelf-col is-active"><div class="dg-chip t-chip">Images</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+    <div class="dg-shelf-col is-main"><div class="dg-chip t-chip">Links</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+    <div class="dg-shelf-col is-active"><div class="dg-chip t-chip">People</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+    <div class="dg-shelf-col is-paper"><div class="dg-chip t-chip">Other</div><div class="dg-dots"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:80px; top:1208px; width:920px; text-align:center">The same notes, by topic</p>
+  <p class="t-note" style="position:absolute; left:490px; top:372px; width:170px; text-align:center">One by one</p>
+  <p class="t-note" style="position:absolute; left:832px; top:580px; width:120px; text-align:left">Reads</p>
+  <p class="t-note" style="position:absolute; left:832px; top:850px; width:120px; text-align:left">Sorts</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="From the loose notes to the reader, then to the sorter and then to the shelf">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M487.7 493.3 Q581 414.7 698.2 443.4"/>
+      <path d="M800 550 L800 631.9"/>
+      <path d="M800 834 L800 903.9"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

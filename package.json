@@ -1,0 +1,14 @@
+{
+  "name": "ui-diagramas",
+  "version": "3.0.0",
+  "private": true,
+  "description": "A personal tool for making drawings that explain how something works",
+  "type": "module",
+  "scripts": {
+    "new": "node scripts/new.mjs",
+    "css": "node scripts/css.mjs",
+    "png": "npm run css && node scripts/export.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "playwright-core": "1.63.0" }
+}

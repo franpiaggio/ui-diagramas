@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How a blur works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-yellow" style="width:1080px; height:1080px">
+  <header class="dg-header">
+    <h1 class="t-title">How a blur works</h1>
+    <p class="dg-counter t-counter">Kernels</p>
+    <p class="t-subtitle">Each pixel becomes the average of its neighbors</p>
+  </header>
+  <p class="t-label" style="position:absolute; left:80px; top:340px; width:360px; text-align:center">Before</p>
+  <div class="dg-box dg-grid is-active" style="position:absolute; left:80px; top:400px; width:360px; height:360px; --n:6"><i></i><i></i><i></i><i style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i class="on is-main"></i><i class="on is-main"></i><i class="on is-main" style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i class="on is-main"></i><i class="on is-main"></i><i class="on is-main" style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i class="on is-main"></i><i class="on is-main"></i><i class="on is-main" style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i></i><i style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i></i><i style="--v:1"></i><i style="--v:1"></i><i style="--v:1"></i></div>
+  <p class="t-label" style="position:absolute; left:640px; top:340px; width:360px; text-align:center">After</p>
+  <div class="dg-box dg-grid is-active" style="position:absolute; left:640px; top:400px; width:360px; height:360px; --n:6"><i></i><i></i><i style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i class="on is-main" style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i><i></i><i></i><i style="--v:0.33"></i><i style="--v:0.67"></i><i style="--v:1"></i><i style="--v:1"></i></div>
+  <div class="dg-box dg-circle dg-circle-lg is-main t-node" style="position:absolute; left:430px; top:800px">Average</div>
+  <p class="t-note" style="position:absolute; left:170px; top:900px; width:230px; text-align:right">9 pixels in</p>
+  <p class="t-note" style="position:absolute; left:680px; top:900px; width:230px; text-align:left">1 pixel out</p>
+  <svg class="dg-arrows" width="1080" height="1080" role="img" aria-label="Nine pixels of the original image are averaged into one pixel of the new image">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M261.7 774.1 Q279 849.1 420.1 876.2"/>
+      <path d="M658 876.1 Q791.6 849.1 815.3 777.8"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>System design</title>
+<link rel="stylesheet" href="../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:1600px; height:1000px">
+  <header class="dg-header" style="left:48px; top:40px">
+    <h1 class="t-title">Name of the system</h1>
+  </header>
+  <div class="dg-zone" style="position:absolute; left:48px; top:164px; width:300px; height:788px"><p class="t-label">Client</p></div>
+  <div class="dg-zone" style="position:absolute; left:388px; top:164px; width:300px; height:788px"><p class="t-label">Edge</p></div>
+  <div class="dg-zone" style="position:absolute; left:728px; top:164px; width:424px; height:788px"><p class="t-label">App</p></div>
+  <div class="dg-zone" style="position:absolute; left:1192px; top:164px; width:360px; height:788px"><p class="t-label">Data</p></div>
+  <div class="dg-box dg-window" style="position:absolute; left:78px; top:490px; width:240px; height:170px">
+    <div class="dg-window-bar"><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i></div><div style="flex:1; display:flex; flex-direction:column; gap:12px; padding:18px 22px 20px"><div class="dg-row is-active"></div><div class="dg-row"></div></div>
+  </div>
+  <div class="dg-box dg-circle dg-circle-lg is-active t-node" style="position:absolute; left:428px; top:465px">Load<br>balancer</div>
+  <div class="dg-box dg-server is-main" style="position:absolute; left:830px; top:499px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:1280px; top:483px">Data</div>
+  <svg class="dg-arrows" width="1600" height="1000" role="img" aria-label="Four pieces in four zones">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M328.1 575 L413.9 575"/>
+      <path d="M658.1 575 L815.9 575"/>
+      <path d="M1060.2 575 L1265.9 575"/>
+    </g>
+  </svg>
+  <span class="dg-step t-chip" style="left:371px; top:575px">1</span>
+  <span class="dg-step t-chip" style="left:737px; top:575px">2</span>
+  <span class="dg-step t-chip" style="left:1164px; top:575px">3</span>
+</div>
+</body>
+</html>

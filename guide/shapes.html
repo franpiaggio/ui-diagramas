@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shapes</title>
+<link rel="stylesheet" href="../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:1080px; height:1040px">
+  <div class="dg-box dg-circle is-active" style="position:absolute; left:81px; top:44px; width:170px; height:170px"></div>
+  <p class="t-note" style="position:absolute; left:42px; top:248px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Circle</b>Does a job</p>
+  <div class="dg-agent is-active" style="position:absolute; left:318px; top:30px">
+    <div class="dg-box dg-agent-body t-agent"></div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <p class="t-note" style="position:absolute; left:290px; top:248px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Agent</b>Decides something</p>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:562px; top:56px; width:200px">
+    <span class="dg-server-name t-agent"></span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <p class="t-note" style="position:absolute; left:538px; top:248px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Server</b>Runs and answers</p>
+  <div class="dg-shape is-active t-agent" style="position:absolute; left:805px; top:44px; width:210px; height:176px">
+    <svg width="210" height="176" aria-hidden="true"><path class="dg-face" d="M88.1 14.1 Q105.0 0.0 121.9 14.1 L193.1 73.9 Q210.0 88.0 193.1 102.1 L121.9 161.9 Q105.0 176.0 88.1 161.9 L16.9 102.1 Q0.0 88.0 16.9 73.9 Z"/></svg>
+    <span></span>
+  </div>
+  <p class="t-note" style="position:absolute; left:786px; top:248px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Diamond</b>Asks yes or no</p>
+  <div class="dg-box dg-panel" style="position:absolute; left:61px; top:374px; width:210px; height:170px; padding:18px"><div class="dg-row is-active"></div><div class="dg-row is-main"></div><div class="dg-row"></div></div>
+  <p class="t-note" style="position:absolute; left:42px; top:578px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Panel</b>Holds things</p>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:334px; top:374px; width:160px; height:170px"></div>
+  <p class="t-note" style="position:absolute; left:290px; top:578px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Cylinder</b>Stored data</p>
+  <div class="dg-box dg-queue is-active" style="position:absolute; left:552px; top:414px; width:220px"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div>
+  <p class="t-note" style="position:absolute; left:538px; top:578px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Queue</b>Waits its turn</p>
+  <div class="dg-dots" style="position:absolute; left:820px; top:422px; width:180px"><i class="dg-dot is-violet"></i><i class="dg-dot is-yellow"></i><i class="dg-dot is-sky"></i><i class="dg-dot is-pink"></i><i class="dg-dot is-green"></i><i class="dg-dot is-coral"></i></div>
+  <p class="t-note" style="position:absolute; left:786px; top:578px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Dots</b>Single units</p>
+  <div class="dg-box dg-card" style="position:absolute; left:61px; top:730px"></div>
+  <p class="t-note" style="position:absolute; left:42px; top:908px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Card</b>Is a result</p>
+  <div class="dg-module" style="position:absolute; left:304px; top:708px; width:220px"><div class="dg-box dg-module-head is-active"></div><div class="dg-box dg-module-body" style="height:90px"></div></div>
+  <p class="t-note" style="position:absolute; left:290px; top:908px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Module</b>A system with parts</p>
+  <div class="dg-shape" style="position:absolute; left:557px; top:704px; width:210px; height:183px">
+    <svg width="210" height="183" aria-hidden="true">
+      <g class="is-paper" transform="translate(0 64)"><path class="dg-side" d="M0.0 59.5 Q0.0 52.5 12.5 46.2 L92.5 6.3 Q105.0 0.0 117.5 6.3 L197.5 46.2 Q210.0 52.5 210.0 59.5 L210.0 59.5 Q210.0 66.5 197.5 72.8 L117.5 112.7 Q105.0 119.0 92.5 112.7 L12.5 72.8 Q0.0 66.5 0.0 59.5 Z"/><path class="dg-face" d="M90.7 7.2 Q105.0 0.0 119.3 7.2 L195.7 45.3 Q210.0 52.5 195.7 59.7 L119.3 97.8 Q105.0 105.0 90.7 97.8 L14.3 59.7 Q0.0 52.5 14.3 45.3 Z"/></g>
+      <g class="is-active" transform="translate(0 32)"><path class="dg-side" d="M0.0 59.5 Q0.0 52.5 12.5 46.2 L92.5 6.3 Q105.0 0.0 117.5 6.3 L197.5 46.2 Q210.0 52.5 210.0 59.5 L210.0 59.5 Q210.0 66.5 197.5 72.8 L117.5 112.7 Q105.0 119.0 92.5 112.7 L12.5 72.8 Q0.0 66.5 0.0 59.5 Z"/><path class="dg-face" d="M90.7 7.2 Q105.0 0.0 119.3 7.2 L195.7 45.3 Q210.0 52.5 195.7 59.7 L119.3 97.8 Q105.0 105.0 90.7 97.8 L14.3 59.7 Q0.0 52.5 14.3 45.3 Z"/></g>
+      <g class="is-main" transform="translate(0 0)"><path class="dg-side" d="M0.0 59.5 Q0.0 52.5 12.5 46.2 L92.5 6.3 Q105.0 0.0 117.5 6.3 L197.5 46.2 Q210.0 52.5 210.0 59.5 L210.0 59.5 Q210.0 66.5 197.5 72.8 L117.5 112.7 Q105.0 119.0 92.5 112.7 L12.5 72.8 Q0.0 66.5 0.0 59.5 Z"/><path class="dg-face" d="M90.7 7.2 Q105.0 0.0 119.3 7.2 L195.7 45.3 Q210.0 52.5 195.7 59.7 L119.3 97.8 Q105.0 105.0 90.7 97.8 L14.3 59.7 Q0.0 52.5 14.3 45.3 Z"/></g>
+    </svg>
+  </div>
+  <p class="t-note" style="position:absolute; left:538px; top:908px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Layers</b>One over another</p>
+  <div class="dg-zone" style="position:absolute; left:800px; top:704px; width:220px; height:170px"></div>
+  <div class="dg-box dg-circle is-active" style="position:absolute; left:820px; top:754px; width:74px; height:74px"></div>
+  <div class="dg-box dg-circle is-active" style="position:absolute; left:924px; top:754px; width:74px; height:74px"></div>
+  <p class="t-note" style="position:absolute; left:786px; top:908px; width:248px; text-align:center"><b style="display:block; font-weight:700; color:var(--ink)">Zone</b>The same place</p>
+</div>
+</body>
+</html>

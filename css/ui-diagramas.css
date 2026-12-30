@@ -1,0 +1,292 @@
+/* Built by scripts/css.mjs. To change something, edit tokens.json or css/pieces.css. */
+@import url("https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500&family=Instrument+Sans:wght@500;600;700&display=swap");
+
+:root {
+  --canvas: #f5f4f1;
+  --canvas-violet: #f4f2fd;
+  --canvas-sky: #e9f6fd;
+  --canvas-green: #ebf8f0;
+  --canvas-yellow: #fbf6e6;
+  --canvas-pink: #fcf0f4;
+  --paper: #ffffff;
+  --ink: #17151f;
+  --ink-soft: #5f5c6b;
+  --main: #3563e9;
+  --on-main: #ffffff;
+  --main-side: #a2bef5;
+  --violet: #b8a4f4;
+  --violet-side: #8e71d6;
+  --sky: #89d2f8;
+  --sky-side: #37a4d5;
+  --green: #7bdca6;
+  --green-side: #3baa73;
+  --yellow: #f9d66d;
+  --yellow-side: #dab332;
+  --coral: #f89779;
+  --coral-side: #d96440;
+  --pink: #fcaed0;
+  --pink-side: #e27aab;
+  --rule: #cfccd6;
+  --line-soft: #dedbe4;
+  --zone: rgba(255, 255, 255, .62);
+  --gap-dots: 10px;
+  --gap-rows: 14px;
+  --gap-cols: 16px;
+  --pad-panel: 22px;
+  --gap-caption: 24px;
+  --gap-arrow: 72px;
+  --margin-canvas: 64px;
+  --radius-unit: 10px;
+  --radius-row: 16px;
+  --radius-card: 26px;
+  --radius-panel: 36px;
+  --radius-pill: 34px;
+  --radius-agent: 62px;
+  --radius-zone: 44px;
+  --radius-round: 50%;
+  --stroke: 5px;
+  --stroke-thin: 3px;
+  --circle-lg: 220px;
+  --circle-md: 176px;
+  --agent-width: 192px;
+  --dot: 34px;
+  --dot-sm: 18px;
+  --step: 44px;
+  --font-diagram: "Instrument Sans", "Inter", system-ui, sans-serif;
+  --font-code: "Geist Mono", ui-monospace, monospace;
+}
+
+.t-title { font-family: var(--font-diagram); font-size: 80px; line-height: 84px; font-weight: 700; letter-spacing: -0.035em; word-spacing: 0.07em; }
+.t-counter { font-family: var(--font-diagram); font-size: 25px; line-height: 30px; font-weight: 600; letter-spacing: -0.01em; }
+.t-subtitle { font-family: var(--font-diagram); font-size: 32px; line-height: 42px; font-weight: 500; letter-spacing: -0.012em; }
+.t-node-lg { font-family: var(--font-diagram); font-size: 54px; line-height: 58px; font-weight: 700; letter-spacing: -0.03em; }
+.t-module { font-family: var(--font-diagram); font-size: 42px; line-height: 48px; font-weight: 700; letter-spacing: -0.02em; word-spacing: 0.04em; }
+.t-node { font-family: var(--font-diagram); font-size: 33px; line-height: 37px; font-weight: 700; letter-spacing: -0.02em; word-spacing: 0.04em; }
+.t-agent { font-family: var(--font-diagram); font-size: 29px; line-height: 34px; font-weight: 700; letter-spacing: -0.02em; }
+.t-card { font-family: var(--font-diagram); font-size: 27px; line-height: 34px; font-weight: 500; letter-spacing: -0.012em; }
+.t-bubble { font-family: var(--font-diagram); font-size: 28px; line-height: 34px; font-weight: 600; letter-spacing: -0.015em; }
+.t-code { font-family: var(--font-code); font-size: 24px; line-height: 38px; font-weight: 500; letter-spacing: -0.02em; }
+.t-chip { font-family: var(--font-diagram); font-size: 23px; line-height: 28px; font-weight: 600; letter-spacing: -0.015em; }
+.t-label { font-family: var(--font-diagram); font-size: 32px; line-height: 40px; font-weight: 700; letter-spacing: -0.02em; word-spacing: 0.04em; }
+.t-note { font-family: var(--font-diagram); font-size: 27px; line-height: 34px; font-weight: 500; letter-spacing: -0.012em; }
+
+/* UI Diagramas: pieces. Every value comes from tokens.json.
+   Sizes are for a canvas 1080 wide. */
+
+/* Canvas. To place a piece: style="position:absolute; left; top". */
+.dg { position: relative; overflow: hidden; background: var(--canvas); color: var(--ink); font-family: var(--font-diagram); -webkit-font-smoothing: antialiased; }
+.dg, .dg *, .dg *::before, .dg *::after { box-sizing: border-box; }
+.dg h1, .dg h2, .dg p { margin: 0; font-family: inherit; color: inherit; }
+
+/* Color. Every kind of piece brings its own, so a drawing is colorful without choosing anything.
+   The parts of a piece inherit it. --tint is its other tone and --on the text on top. */
+.dg-agent.is-active, .dg-module-head.is-active, .is-violet { --fill: var(--violet); --tint: var(--violet-side); --on: var(--ink); }
+.dg-circle.is-active, .dg-curve.is-active, .is-sky { --fill: var(--sky); --tint: var(--sky-side); --on: var(--ink); }
+.dg-server.is-active, .dg-card.is-active, .is-green { --fill: var(--green); --tint: var(--green-side); --on: var(--ink); }
+.dg-db.is-active, .dg-bubble.is-active, .is-yellow { --fill: var(--yellow); --tint: var(--yellow-side); --on: var(--ink); }
+.dg-shape.is-active, .is-coral { --fill: var(--coral); --tint: var(--coral-side); --on: var(--ink); }
+.dg-queue.is-active, .is-pink { --fill: var(--pink); --tint: var(--pink-side); --on: var(--ink); }
+.is-main { --fill: var(--main); --tint: var(--main-side); --on: var(--on-main); }
+.is-paper { --fill: var(--paper); --tint: var(--line-soft); --on: var(--ink); }
+
+/* The canvas takes the color of the topic. */
+.on-violet { --canvas: var(--canvas-violet); }
+.on-sky { --canvas: var(--canvas-sky); }
+.on-green { --canvas: var(--canvas-green); }
+.on-yellow { --canvas: var(--canvas-yellow); }
+.on-pink { --canvas: var(--canvas-pink); }
+
+/* Base: a flat piece. No outline and no shadow, the color does the work. */
+.dg-box, .dg-row, .dg-chip, .dg-dot {
+  position: relative; display: flex; align-items: center; justify-content: center; text-align: center;
+  background: var(--fill, var(--paper)); color: var(--on, var(--ink));
+}
+
+/* Shapes */
+.dg-circle { width: var(--circle-md); height: var(--circle-md); border-radius: var(--radius-round); }
+.dg-circle-lg { width: var(--circle-lg); height: var(--circle-lg); }
+.dg-panel { border-radius: var(--radius-panel); padding: var(--pad-panel); flex-direction: column; align-items: stretch; gap: var(--gap-rows); }
+.dg-card { border-radius: var(--radius-card); min-width: 210px; min-height: 118px; padding: 0 12px; }
+
+/* Rows live inside a white piece: without a color they take the one of the canvas. */
+.dg-row { border-radius: var(--radius-row); min-height: 34px; flex: 1; background: var(--fill, var(--canvas)); }
+.dg-row.is-paper { --fill: var(--canvas); }
+.dg-row.is-active { --fill: var(--sky); --on: var(--ink); }
+.dg-row.is-active:nth-child(4n + 2) { --fill: var(--yellow); }
+.dg-row.is-active:nth-child(4n + 3) { --fill: var(--pink); }
+.dg-row.is-active:nth-child(4n) { --fill: var(--green); }
+.dg-row-post { justify-content: flex-start; gap: 18px; padding: 0 26px; }
+.dg-row > .dg-dot { background: var(--paper); border-radius: var(--radius-round); }
+.dg-row:not(.is-active, .is-main) > .dg-dot { background: var(--line-soft); }
+.dg-line { width: 160px; height: 10px; border-radius: 5px; background: var(--on, var(--ink)); }
+.dg-line-empty { background: var(--line-soft); }
+
+/* A unit: one note, one post, one request. */
+.dg-dot { width: var(--dot); height: var(--dot); border-radius: var(--radius-unit); flex: none; background: var(--fill, var(--line-soft)); }
+.dg-dot-sm { width: var(--dot-sm); height: var(--dot-sm); border-radius: var(--radius-round); }
+.dg-chip { height: 60px; border-radius: var(--radius-row); }
+
+/* Shelf */
+.dg-shelf { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--gap-cols); align-items: start; justify-content: normal; border-radius: var(--radius-panel); padding: 24px; }
+.dg-shelf-col { display: flex; flex-direction: column; gap: 18px; }
+.dg-shelf-col { --on: var(--ink); --fill: var(--violet); }
+.dg-shelf-col:nth-child(2) { --fill: var(--yellow); }
+.dg-shelf-col:nth-child(3) { --fill: var(--green); }
+.dg-shelf-col:nth-child(4) { --fill: var(--coral); }
+.dg-shelf-col:nth-child(5) { --fill: var(--sky); }
+.dg-shelf-col.is-paper { --fill: var(--line-soft); }
+.dg-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--gap-dots); }
+
+/* Module: a colored head on a white body. */
+.dg-module { position: relative; width: 488px; }
+.dg-module-head { height: 88px; border-radius: var(--radius-panel) var(--radius-panel) 0 0; }
+.dg-module-body { --fill: var(--paper); --on: var(--ink); padding: 22px 20px 26px; border-radius: 0 0 var(--radius-panel) var(--radius-panel); flex-direction: column; gap: 16px; }
+
+/* Window and bubble */
+.dg-window { border-radius: var(--radius-panel); flex-direction: column; align-items: stretch; justify-content: flex-start; }
+.dg-window-bar { --a: var(--coral); --b: var(--yellow); --c: var(--green); height: 57px; padding: 0 26px; display: flex; align-items: center; gap: 10px; background: var(--ink); border-radius: var(--radius-panel) var(--radius-panel) 0 0; }
+.dg-window-bar > .dg-dot { background: var(--a); }
+.dg-window-bar > .dg-dot:nth-child(2) { background: var(--b); }
+.dg-window-bar > .dg-dot:nth-child(3) { background: var(--c); }
+.dg-bubble { border-radius: var(--radius-pill); min-height: 80px; padding: 0 34px; }
+.dg-bubble:not([class*="is-"]) { --fill: var(--canvas); }
+
+/* Agent: two eyes and a name. Whatever has eyes decides something. */
+.dg-agent { position: relative; width: var(--agent-width); height: 202px; }
+.dg-agent-body { position: absolute; inset: 0; padding: 92px 10px 0; border-radius: var(--radius-agent); }
+.dg-agent-head { --fill: transparent; position: absolute; left: 0; right: 0; top: 42px; height: 50px; gap: 30px; }
+/* Other bodies, for when there is more than one agent. */
+.is-cookie > .dg-agent-body { border-radius: 0; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M99.6 50.0 99.0 53.2 97.4 56.2 95.1 59.0 92.9 61.5 91.3 64.0 90.5 66.8 90.3 69.9 90.4 73.3 90.1 76.8 89.2 80.1 87.3 82.7 84.5 84.5 81.1 85.5 77.7 86.1 74.5 86.7 71.8 87.7 69.5 89.5 67.4 92.0 65.2 94.7 62.6 97.1 59.7 98.6 56.4 99.0 53.2 98.2 50.0 96.6 47.1 94.8 44.3 93.4 41.5 92.8 38.5 92.9 35.2 93.6 31.7 94.1 28.3 94.1 25.2 93.0 22.7 90.8 20.9 87.9 19.7 84.6 18.6 81.4 17.2 78.8 15.2 76.7 12.7 75.0 9.6 73.3 6.7 71.4 4.4 68.9 3.1 65.9 2.9 62.6 3.7 59.2 4.9 55.9 6.0 52.9 6.4 50.0 6.0 47.1 4.9 44.1 3.7 40.8 2.9 37.4 3.1 34.1 4.4 31.1 6.7 28.6 9.6 26.7 12.7 25.0 15.2 23.3 17.2 21.2 18.6 18.6 19.7 15.4 20.9 12.1 22.7 9.2 25.2 7.0 28.3 5.9 31.7 5.9 35.2 6.4 38.5 7.1 41.5 7.2 44.3 6.6 47.1 5.2 50.0 3.4 53.2 1.8 56.4 1.0 59.7 1.4 62.6 2.9 65.2 5.3 67.4 8.0 69.5 10.5 71.8 12.3 74.5 13.3 77.7 13.9 81.1 14.5 84.5 15.5 87.3 17.3 89.2 19.9 90.1 23.2 90.4 26.7 90.3 30.1 90.5 33.2 91.3 36.0 92.9 38.5 95.1 41.0 97.4 43.8 99.0 46.8Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M99.6 50.0 99.0 53.2 97.4 56.2 95.1 59.0 92.9 61.5 91.3 64.0 90.5 66.8 90.3 69.9 90.4 73.3 90.1 76.8 89.2 80.1 87.3 82.7 84.5 84.5 81.1 85.5 77.7 86.1 74.5 86.7 71.8 87.7 69.5 89.5 67.4 92.0 65.2 94.7 62.6 97.1 59.7 98.6 56.4 99.0 53.2 98.2 50.0 96.6 47.1 94.8 44.3 93.4 41.5 92.8 38.5 92.9 35.2 93.6 31.7 94.1 28.3 94.1 25.2 93.0 22.7 90.8 20.9 87.9 19.7 84.6 18.6 81.4 17.2 78.8 15.2 76.7 12.7 75.0 9.6 73.3 6.7 71.4 4.4 68.9 3.1 65.9 2.9 62.6 3.7 59.2 4.9 55.9 6.0 52.9 6.4 50.0 6.0 47.1 4.9 44.1 3.7 40.8 2.9 37.4 3.1 34.1 4.4 31.1 6.7 28.6 9.6 26.7 12.7 25.0 15.2 23.3 17.2 21.2 18.6 18.6 19.7 15.4 20.9 12.1 22.7 9.2 25.2 7.0 28.3 5.9 31.7 5.9 35.2 6.4 38.5 7.1 41.5 7.2 44.3 6.6 47.1 5.2 50.0 3.4 53.2 1.8 56.4 1.0 59.7 1.4 62.6 2.9 65.2 5.3 67.4 8.0 69.5 10.5 71.8 12.3 74.5 13.3 77.7 13.9 81.1 14.5 84.5 15.5 87.3 17.3 89.2 19.9 90.1 23.2 90.4 26.7 90.3 30.1 90.5 33.2 91.3 36.0 92.9 38.5 95.1 41.0 97.4 43.8 99.0 46.8Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; }
+.is-flower > .dg-agent-body { border-radius: 0; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M31.59 11.76A20.6 20.6 0 0 1 68.41 11.76A20.6 20.6 0 0 1 91.37 40.56A20.6 20.6 0 0 1 83.18 76.46A20.6 20.6 0 0 1 50.00 92.44A20.6 20.6 0 0 1 16.82 76.46A20.6 20.6 0 0 1 8.63 40.56A20.6 20.6 0 0 1 31.59 11.76Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M31.59 11.76A20.6 20.6 0 0 1 68.41 11.76A20.6 20.6 0 0 1 91.37 40.56A20.6 20.6 0 0 1 83.18 76.46A20.6 20.6 0 0 1 50.00 92.44A20.6 20.6 0 0 1 16.82 76.46A20.6 20.6 0 0 1 8.63 40.56A20.6 20.6 0 0 1 31.59 11.76Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; }
+.is-clover > .dg-agent-body { border-radius: 0; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M86.14 50.00A25.6 25.6 0 0 1 50.00 86.14A25.6 25.6 0 0 1 13.86 50.00A25.6 25.6 0 0 1 50.00 13.86A25.6 25.6 0 0 1 86.14 50.00Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M86.14 50.00A25.6 25.6 0 0 1 50.00 86.14A25.6 25.6 0 0 1 13.86 50.00A25.6 25.6 0 0 1 50.00 13.86A25.6 25.6 0 0 1 86.14 50.00Z'/%3E%3C/svg%3E") 0 0 / 100% 100%; }
+.is-round > .dg-agent-body { border-radius: var(--radius-round); }
+/* Eyes look at what the agent is doing. */
+.looks-up > .dg-agent-head { translate: 0 -12px; }
+.looks-down > .dg-agent-head { translate: 0 8px; }
+.looks-left > .dg-agent-head { translate: -20px 0; }
+.looks-right > .dg-agent-head { translate: 20px 0; }
+.looks-up.looks-left > .dg-agent-head { translate: -18px -10px; }
+.looks-up.looks-right > .dg-agent-head { translate: 18px -10px; }
+.looks-down.looks-left > .dg-agent-head { translate: -18px 6px; }
+.looks-down.looks-right > .dg-agent-head { translate: 18px 6px; }
+.dg-eye { width: 21px; height: 48px; border-radius: 11px; background: var(--on, var(--ink)); }
+.dg-eye.is-closed { height: 9px; width: 28px; }
+
+/* Arrows: one SVG layer the size of the canvas, absolute coordinates. */
+.dg-arrows { position: absolute; z-index: 2; left: 0; top: 0; overflow: visible; pointer-events: none; fill: none; stroke: var(--ink); stroke-width: var(--stroke); stroke-linecap: round; stroke-linejoin: round; }
+.dg-arrows .dg-tip { fill: none; stroke: var(--ink); stroke-width: var(--stroke); }
+.dg-arrows .is-off { stroke: var(--line-soft); }
+
+/* Header: the topic, the title and one sentence. */
+.dg-header { position: absolute; left: 80px; right: 80px; top: 64px; display: flex; flex-direction: column; align-items: flex-start; }
+.dg .dg-counter { order: -1; margin-bottom: 16px; padding: 7px 18px 8px; border-radius: 24px; background: var(--ink); color: var(--paper); }
+.dg-header .t-subtitle { margin-top: 10px; color: var(--ink-soft); }
+.dg .t-note { color: var(--ink-soft); }
+
+/* States */
+.dg-tag { --fill: transparent; border: var(--stroke-thin) dashed var(--ink-soft); border-radius: var(--radius-pill); min-height: 60px; padding: 0 34px; }
+.is-pending { --fill: transparent; border: var(--stroke-thin) dashed var(--ink-soft); }
+.is-off { --fill: var(--line-soft); --tint: var(--rule); --on: var(--ink-soft); }
+
+/* ---------- Server and data ---------- */
+
+/* Database: a cylinder standing up. Queue: the same cylinder, lying down. */
+.dg-db { width: 184px; height: 184px; padding-top: 40px; border-radius: 50% / 26px; }
+.dg-db::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 52px; background: var(--tint, var(--zone)); border-radius: 50%; }
+.dg-queue { width: 380px; height: 96px; padding: 0 62px 0 34px; gap: var(--gap-dots); border-radius: 26px / 50%; }
+.dg-queue::after { content: ""; position: absolute; top: 0; bottom: 0; right: 0; width: 52px; background: var(--tint, var(--zone)); border-radius: 50%; }
+.dg-queue > .dg-dot { background: var(--on, var(--ink)); }
+
+/* Server: a name on top and the tray with lights below. */
+.dg-server { width: 220px; border-radius: var(--radius-card); flex-direction: column; align-items: stretch; justify-content: flex-start; }
+.dg-server-name { min-height: 100px; padding: 0 14px; display: flex; align-items: center; justify-content: center; }
+.dg-server-rack { height: 50px; padding: 0 22px; display: flex; align-items: center; gap: 9px; background: var(--ink); border-radius: 0 0 var(--radius-card) var(--radius-card); }
+.dg-server-rack > .dg-dot { --fill: var(--green); width: 14px; height: 14px; border-radius: var(--radius-round); }
+.dg-server-rack > .dg-dot:nth-child(2) { --fill: var(--yellow); }
+.dg-server-rack > .dg-line { flex: 1; width: auto; height: 6px; margin-left: 8px; background: var(--paper); opacity: .28; }
+.is-off .dg-server-rack { background: var(--line-soft); }
+.is-off .dg-server-rack > .dg-dot { background: var(--paper); }
+
+/* Copies in a row: the same server, shorter. */
+.dg-server-sm .dg-server-name { min-height: 66px; }
+.dg-server-sm .dg-server-rack { height: 44px; }
+
+/* Entity: the head of a module and rows with name and type. */
+.dg-entity { position: relative; width: 380px; }
+.dg-entity .dg-module-body { padding: 8px 0 10px; gap: 0; align-items: stretch; }
+.dg-entity-row { display: flex; justify-content: space-between; gap: 16px; padding: 12px 28px; }
+.dg-entity-row + .dg-entity-row { border-top: var(--stroke-thin) solid var(--canvas); }
+.dg-entity-row > :last-child { color: var(--ink-soft); }
+
+/* Phone */
+.dg-phone { --fill: var(--ink); width: 140px; height: 230px; padding: 36px 14px 32px; border-radius: 34px; flex-direction: column; gap: 10px; align-items: stretch; justify-content: flex-start; }
+.dg-phone > .dg-row:not([class*="is-"]) { --fill: var(--paper); }
+.dg-phone::after { content: ""; position: absolute; left: 50%; bottom: 14px; width: 40px; height: 5px; margin-left: -20px; border-radius: 3px; background: var(--paper); opacity: .4; }
+
+/* Zone: groups pieces that live in the same place. It goes at the back. */
+.dg-zone { position: absolute; background: var(--zone); border-radius: var(--radius-zone); }
+.dg-zone > .t-label { position: absolute; left: 0; right: 0; top: 20px; text-align: center; }
+
+/* ---------- Shaders and images ---------- */
+
+/* Grid: each cell holds its value from 0 to 1 in --v, from the canvas color up to --level. */
+.dg-grid, .dg-ramp { --level: color-mix(in srgb, var(--ink) 82%, var(--canvas)); background: var(--paper); align-items: stretch; justify-content: stretch; gap: 5px; }
+.dg-grid.is-violet, .dg-ramp.is-violet { --level: var(--violet-side); }
+.dg-grid.is-main, .dg-ramp.is-main, .dg-grid > .is-main, .dg-ramp > .is-main { --level: var(--main); }
+.dg-grid { border-radius: var(--radius-panel); display: grid; grid-template-columns: repeat(var(--n, 8), 1fr); grid-auto-rows: 1fr; padding: 18px; }
+.dg-ramp { border-radius: var(--radius-card); height: 72px; padding: 11px; }
+.dg-ramp > i { flex: 1; }
+.dg-grid > i, .dg-ramp > i { border-radius: 8px; background: color-mix(in srgb, var(--level) calc(var(--v, 0) * 100%), var(--zero, var(--canvas))); }
+.dg-grid > .on { --zero: var(--tint); }
+
+/* UV map: --u adds coral and --v adds green, from 0 to 1. */
+.dg-grid.is-uv > i, .dg-ramp.is-uv > i { background: color-mix(in oklab, color-mix(in oklab, var(--yellow) calc(var(--u, 0) * 100%), var(--green)) calc(var(--v, 0) * 100%), color-mix(in oklab, var(--coral) calc(var(--u, 0) * 100%), var(--ink))); }
+.dg-grid.is-uv > .on { z-index: 1; box-shadow: 0 0 0 5px var(--paper), 0 0 0 10px var(--ink); }
+/* A pixel between three vertices: --a is the weight of the first one and --b splits the rest. */
+.dg-grid.is-mixed > .on { background: color-mix(in oklab, var(--coral) calc(var(--a) * 100%), color-mix(in oklab, var(--yellow) calc(var(--b) * 100%), var(--main))); }
+
+/* Curve: a function drawn inside a panel. */
+.dg-curve { background: var(--paper); border-radius: var(--radius-panel); overflow: hidden; }
+.dg-curve > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.dg-axis { fill: none; stroke: var(--rule); stroke-width: var(--stroke-thin); stroke-linecap: round; }
+.dg-plot { fill: none; stroke: var(--ink); stroke-width: var(--stroke); stroke-linecap: round; stroke-linejoin: round; }
+.dg-area { fill: var(--fill, var(--sky)); }
+.dg-curve:is(.is-violet, .is-sky, .is-green, .is-yellow, .is-coral, .is-pink) > svg > .dg-plot { stroke: var(--tint); stroke-width: 7px; }
+
+/* Picture: a small landscape. */
+.dg-image { background: color-mix(in srgb, var(--sky) 45%, var(--paper)); border-radius: var(--radius-card); overflow: hidden; }
+.dg-image > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+/* Shapes with corners of their own: file, decision and layers. They are SVG. */
+.dg-shape { position: relative; display: flex; align-items: center; justify-content: center; text-align: center; }
+.dg-shape > svg { position: absolute; left: 0; top: 0; overflow: visible; }
+.dg-shape > span { position: relative; color: var(--on, var(--ink)); }
+.dg-face { fill: var(--fill, var(--paper)); }
+.dg-side { fill: color-mix(in srgb, var(--fill, var(--paper)) 74%, var(--ink)); }
+.dg-fold { fill: var(--tint, var(--zone)); }
+
+.dg-shape g.is-active { --fill: var(--green); }
+.dg-shape g.is-active:last-child { --fill: var(--pink); }
+
+/* ---------- Text, order and size ---------- */
+
+/* Code: a window with a few real lines. */
+.dg-code { border-radius: var(--radius-panel); flex-direction: column; align-items: stretch; justify-content: flex-start; text-align: left; }
+.dg-code-lines { position: relative; padding: 18px 0 22px; }
+.dg-code-lines > span { display: block; padding: 4px 30px; white-space: pre; }
+.dg-code-lines > .is-main, .dg-code-lines > .is-active { background: var(--fill); color: var(--on); }
+
+/* Step: the number that orders the arrows. */
+.dg-step { position: absolute; z-index: 3; width: var(--step); height: var(--step); margin: calc(var(--step) / -2) 0 0 calc(var(--step) / -2); border-radius: var(--radius-round); background: var(--ink); color: var(--paper); display: flex; align-items: center; justify-content: center; }
+
+/* Bar: how much each part takes. The height or width of each segment is a %. */
+.dg-bar { background: transparent; border-radius: var(--radius-card); flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 6px; }
+.dg-bar > * { display: flex; align-items: center; justify-content: center; border-radius: var(--radius-row); background: var(--fill, var(--paper)); color: var(--on, var(--ink)); }
+.dg-bar > .is-active { --fill: var(--violet); --on: var(--ink); }
+.dg-bar > .is-active:nth-child(4n + 2) { --fill: var(--yellow); }
+.dg-bar > .is-active:nth-child(4n) { --fill: var(--green); }
+.dg-bar-row { flex-direction: row; }
+
+/* Icon: 48 by 48, same stroke as the arrows. It goes inside a circle or a card. */
+.dg-icon { flex: none; width: 60px; height: 60px; fill: none; stroke: var(--on, var(--ink)); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.dg-icon-card { flex-direction: row; justify-content: flex-start; gap: 16px; padding: 0 22px; text-align: left; }

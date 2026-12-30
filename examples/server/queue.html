@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How a queue works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-green" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How a queue works</h1>
+    <p class="dg-counter t-counter">Queues</p>
+    <p class="t-subtitle">The API answers right away and the job runs later</p>
+  </header>
+  <div class="dg-box dg-phone" style="position:absolute; left:110px; top:346px"><div class="dg-row is-active"></div><div class="dg-row"></div><div class="dg-row"></div></div>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:560px; top:380px; width:260px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-queue is-main" style="position:absolute; left:350px; top:680px"><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i><i class="dg-dot"></i></div>
+  <p class="t-label" style="position:absolute; left:760px; top:706px; width:260px; text-align:left">Queue</p>
+  <div class="dg-box dg-circle is-active t-agent" style="position:absolute; left:132px; top:892px">Worker</div>
+  <div class="dg-box dg-circle is-active t-agent" style="position:absolute; left:452px; top:892px">Worker</div>
+  <div class="dg-box dg-circle is-active t-agent" style="position:absolute; left:772px; top:892px">Worker</div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:448px; top:1140px; width:184px; height:160px">Done</div>
+  <p class="t-note" style="position:absolute; left:290px; top:360px; width:220px; text-align:center">New job</p>
+  <p class="t-note" style="position:absolute; left:290px; top:556px; width:220px; text-align:center">Got it</p>
+  <p class="t-note" style="position:absolute; left:716px; top:592px; width:240px; text-align:left">Saves it</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The phone sends a job, the API answers right away and leaves it in a queue. Three workers process it and store the result">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M260 417.7 Q400.4 386.4 546 421.5"/>
+      <path d="M548 493.1 Q400.7 537.1 263.9 502.6"/>
+      <path d="M689.5 540.1 Q683.8 602.4 607.6 669.4"/>
+      <path d="M540 786 L540 801.8 Q540 829.8 512 829.8 L248 829.8 Q220 829.8 220 857.8 L220 878"/>
+      <path d="M540 786.1 L540 878"/>
+      <path d="M540 786 L540 801.8 Q540 829.8 568 829.8 L832 829.8 Q860 829.8 860 857.8 L860 878"/>
+      <path d="M220 1080.1 L220 1186 Q220 1222 256 1222 L434 1222"/>
+      <path d="M540 1075.1 L540 1130.9"/>
+      <path d="M860 1080.1 L860 1186 Q860 1222 824 1222 L646 1222"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

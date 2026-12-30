@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vertical</title>
+<link rel="stylesheet" href="../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How the reader works</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">It reads a note and writes an answer</p>
+  </header>
+
+  <div class="dg-box dg-circle is-active t-node"
+       style="position:absolute; left:452px; top:400px">Reader</div>
+  <div class="dg-box dg-card t-card"
+       style="position:absolute; left:435px; top:660px">Answers</div>
+
+  <svg class="dg-arrows" width="1080" height="1350">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M540 588 L540 645.9"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

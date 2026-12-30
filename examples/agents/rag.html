@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How RAG works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-violet" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How RAG works</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">The model gets the passages along with the question</p>
+  </header>
+  <div class="dg-box dg-bubble is-active t-bubble" style="position:absolute; left:80px; top:344px; width:416px; height:86px">How do refunds work?</div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:200px; top:540px">Search</div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:800px; top:536px">Docs</div>
+  <div class="dg-box dg-panel" style="position:absolute; left:98px; top:850px; width:380px; height:250px">
+    <div class="dg-row dg-row-post is-active"><i class="dg-dot"></i><i class="dg-line" style="width:170px"></i></div>
+    <div class="dg-row dg-row-post is-paper"><i class="dg-dot"></i><i class="dg-line dg-line-empty" style="width:210px"></i></div>
+    <div class="dg-row dg-row-post is-paper"><i class="dg-dot"></i><i class="dg-line dg-line-empty" style="width:150px"></i></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:64px; top:1122px; width:448px; text-align:center">Question and passages</p>
+  <div class="dg-agent is-main looks-left" style="position:absolute; left:796px; top:874px">
+    <div class="dg-box dg-agent-body t-agent">Model</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-box dg-card is-green t-card" style="position:absolute; left:787px; top:1168px">Answer<br>with sources</div>
+  <p class="t-note" style="position:absolute; left:480px; top:520px; width:220px; text-align:center">Match</p>
+  <p class="t-note" style="position:absolute; left:480px; top:712px; width:220px; text-align:center">Top passages</p>
+  <p class="t-note" style="position:absolute; left:312px; top:760px; width:150px; text-align:left">Collects</p>
+  <p class="t-note" style="position:absolute; left:560px; top:908px; width:170px; text-align:center">Reads</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The question goes to search, which brings passages from the documents. The model reads the question and the passages and answers with its sources">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M288 444 L288 525.9"/>
+      <path d="M384.1 595.7 Q589.5 550.5 785.9 603.2"/>
+      <path d="M787.6 664.4 Q589.7 709.6 386.4 664.4"/>
+      <path d="M288 728 L288 836"/>
+      <path d="M488.2 972.9 Q639.6 942.5 782.2 982.2"/>
+      <path d="M892 1088 L892 1154"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

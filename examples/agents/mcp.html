@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How MCP works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-violet" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How MCP works</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">A small server lets a model use your app</p>
+  </header>
+  <div class="dg-box dg-window" style="position:absolute; left:120px; top:336px; width:840px; height:330px">
+    <div class="dg-window-bar"><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i></div>
+  </div>
+  <div class="dg-box dg-bubble is-active t-bubble" style="position:absolute; left:414px; top:424px">What is left for this week?</div>
+  <div class="dg-box dg-bubble" style="position:absolute; left:158px; top:530px; width:500px; height:104px; padding:16px 18px; gap:14px; align-items:stretch">
+    <div class="dg-row is-main"></div>
+    <div class="dg-row is-main"></div>
+    <div class="dg-row is-main"></div>
+  </div>
+  <p class="t-label" style="position:absolute; left:120px; top:690px; width:300px; text-align:left">Chat</p>
+  <div class="dg-box dg-circle is-main t-node-lg" style="position:absolute; left:442px; top:756px; width:196px; height:196px">MCP</div>
+  <p class="t-note" style="position:absolute; left:200px; top:835px; width:210px; text-align:right">Question in</p>
+  <p class="t-note" style="position:absolute; left:674px; top:835px; width:210px; text-align:left">Data out</p>
+  <div class="dg-module" style="position:absolute; left:296px; top:1022px">
+    <div class="dg-box dg-module-head is-active t-module">Your app</div>
+    <div class="dg-box dg-module-body t-card"><span>Find tasks</span><span>Read a task</span><span>Mark as done</span></div>
+  </div>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The question goes down from the chat to the app through the MCP server, and the data comes back the same way">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M508 678 L508 744"/>
+      <path d="M572 744 L572 678"/>
+      <path d="M508 959.1 L508 1014.9"/>
+      <path d="M572 1014.9 L572 959.1"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

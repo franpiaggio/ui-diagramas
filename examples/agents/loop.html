@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How an agent works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-violet" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How an agent works</h1>
+    <p class="dg-counter t-counter">Agents</p>
+    <p class="t-subtitle">It repeats these steps until the task is done</p>
+  </header>
+  <div class="dg-box dg-card t-card" style="position:absolute; left:80px; top:372px">Goal</div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:452px; top:340px">Plan</div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:772px; top:760px">Act</div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:132px; top:760px">Check</div>
+  <div class="dg-agent is-main looks-right" style="position:absolute; left:444px; top:610px">
+    <div class="dg-box dg-agent-body t-agent">Agent</div>
+    <div class="dg-box dg-agent-head"><i class="dg-eye"></i><i class="dg-eye"></i></div>
+  </div>
+  <div class="dg-box dg-panel" style="position:absolute; left:700px; top:1070px; width:320px; height:150px; gap:var(--gap-dots); padding:16px"><div class="dg-row is-active"></div><div class="dg-row"></div></div>
+  <p class="t-label" style="position:absolute; left:700px; top:1240px; width:320px; text-align:center">Tools</p>
+  <div class="dg-box dg-card is-green t-card" style="position:absolute; left:115px; top:1090px">Done</div>
+  <p class="t-note" style="position:absolute; left:820px; top:560px; width:200px; text-align:left">Next step</p>
+  <p class="t-note" style="position:absolute; left:440px; top:940px; width:200px; text-align:center">Result</p>
+  <p class="t-note" style="position:absolute; left:60px; top:560px; width:200px; text-align:right">Not yet</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="The goal goes into planning, then acting, then checking, and back to planning until the job is done">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M302.1 430 L437.8 430"/>
+      <path d="M637.6 456 Q797.8 525.2 844 746.1"/>
+      <path d="M758.1 870 Q539.9 956.1 321.7 871.8"/>
+      <path d="M234.1 747.8 Q282.3 525.1 440.7 457.8"/>
+      <path d="M860 948 L860 1056"/>
+      <path d="M220 948.1 L220 1075.9"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Step</title>
+<link rel="stylesheet" href="../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg" style="width:1080px; height:250px">
+  <div class="dg-box dg-card t-card" style="position:absolute; left:64px; top:60px">Browser</div>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:430px; top:48px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:832px; top:30px">Data</div>
+  <svg class="dg-arrows" width="1080" height="250" role="img" aria-label="Three pieces joined by numbered arrows">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M286 118 L416 118"/>
+      <path d="M662.3 118 L817.8 118"/>
+    </g>
+  </svg>
+  <span class="dg-step t-chip" style="left:344px; top:118px">1</span>
+  <span class="dg-step t-chip" style="left:734px; top:118px">2</span>
+</div>
+</body>
+</html>

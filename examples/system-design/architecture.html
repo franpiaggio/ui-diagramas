@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Architecture of a web app</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-sky" style="width:1600px; height:1000px">
+  <header class="dg-header" style="left:48px; top:40px">
+    <h1 class="t-title">Architecture of a web app</h1>
+  </header>
+  <div class="dg-zone" style="position:absolute; left:48px; top:164px; width:300px; height:788px"><p class="t-label">Client</p></div>
+  <div class="dg-zone" style="position:absolute; left:388px; top:164px; width:300px; height:788px"><p class="t-label">Edge</p></div>
+  <div class="dg-zone" style="position:absolute; left:728px; top:164px; width:424px; height:788px"><p class="t-label">App</p></div>
+  <div class="dg-zone" style="position:absolute; left:1192px; top:164px; width:360px; height:788px"><p class="t-label">Data</p></div>
+  <div class="dg-box dg-window" style="position:absolute; left:78px; top:240px; width:240px; height:170px">
+    <div class="dg-window-bar"><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i><i class="dg-dot dg-dot-sm"></i></div><div style="flex:1; display:flex; flex-direction:column; gap:12px; padding:18px 22px 20px"><div class="dg-row is-active"></div><div class="dg-row"></div></div>
+  </div>
+  <div class="dg-box dg-phone" style="position:absolute; left:128px; top:460px"><div class="dg-row is-active"></div><div class="dg-row"></div><div class="dg-row"></div></div>
+  <div class="dg-box dg-server is-paper" style="position:absolute; left:98px; top:764px; width:200px">
+    <span class="dg-server-name t-agent">Partner</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:450px; top:237px">CDN</div>
+  <div class="dg-box dg-circle dg-circle-lg is-active t-node" style="position:absolute; left:428px; top:465px">Load<br>balancer</div>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:830px; top:249px">
+    <span class="dg-server-name t-agent">Web</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-server is-main" style="position:absolute; left:830px; top:499px">
+    <span class="dg-server-name t-agent">API</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-server is-active" style="position:absolute; left:830px; top:764px">
+    <span class="dg-server-name t-agent">Worker</span>
+    <span class="dg-server-rack"><i class="dg-dot is-active"></i><i class="dg-dot is-main"></i><i class="dg-line"></i></span>
+  </div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:1280px; top:233px">Cache</div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:1280px; top:483px">Main DB</div>
+  <div class="dg-box dg-db is-active t-agent" style="position:absolute; left:1280px; top:748px">Files</div>
+  <p class="t-note" style="position:absolute; left:956px; top:684px; width:120px; text-align:left">Jobs</p>
+  <svg class="dg-arrows" width="1600" height="1000" role="img" aria-label="Architecture in four zones: client, edge, app and data">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M328 325 L436 325"/>
+      <path d="M278.1 575 L413.8 575"/>
+      <path d="M308 839.4 Q493.7 827 527.6 699.8"/>
+      <path d="M636 325 L815.9 325"/>
+      <path d="M658.1 575 L815.9 575"/>
+      <path d="M940 409.1 L940 485"/>
+      <path d="M1059.7 545 Q1153.4 513.9 1269.2 381.8"/>
+      <path d="M1060.2 575 L1265.9 575"/>
+      <path d="M940 663.2 L940 750"/>
+      <path d="M1060.2 840 L1265.9 840"/>
+    </g>
+  </svg>
+  <span class="dg-step t-chip" style="left:384px; top:325px">1</span>
+  <span class="dg-step t-chip" style="left:728px; top:325px">2</span>
+  <span class="dg-step t-chip" style="left:940px; top:443px">3</span>
+  <span class="dg-step t-chip" style="left:1160px; top:488px">4</span>
+  <span class="dg-step t-chip" style="left:1164px; top:575px">5</span>
+</div>
+</body>
+</html>

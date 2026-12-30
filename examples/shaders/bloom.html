@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>How bloom works</title>
+<link rel="stylesheet" href="../../css/ui-diagramas.css">
+<style>body{margin:0}</style>
+</head>
+<body>
+<div class="dg on-pink" style="width:1080px; height:1350px">
+  <header class="dg-header">
+    <h1 class="t-title">How bloom works</h1>
+    <p class="dg-counter t-counter">Render passes</p>
+    <p class="t-subtitle">The bright parts are blurred and added back</p>
+  </header>
+  <div class="dg-box dg-image" style="position:absolute; left:80px; top:350px; width:340px; height:250px"><svg viewBox="0 0 330 240" aria-hidden="true"><circle cx="238" cy="86" r="41" fill="var(--yellow)"/><path d="M-10 192 Q86 43 205 216 V260 H-10 Z" fill="var(--green)"/><path d="M99 260 Q224 110 350 192 V260 Z" fill="var(--violet)"/></svg></div>
+  <p class="t-label" style="position:absolute; left:290px; top:640px; width:130px; text-align:right">Scene</p>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:710px; top:360px; width:190px; height:190px">Bright<br>pass</div>
+  <div class="dg-box dg-image" style="position:absolute; left:655px; top:650px; width:300px; height:210px"><svg viewBox="0 0 290 200" aria-hidden="true"><circle cx="209" cy="72" r="34" fill="var(--yellow)"/></svg></div>
+  <div class="dg-box dg-circle is-active t-node" style="position:absolute; left:717px; top:940px">Blur</div>
+  <div class="dg-box dg-circle is-main t-node" style="position:absolute; left:162px; top:940px">Add</div>
+  <div class="dg-box dg-image" style="position:absolute; left:420px; top:1130px; width:300px; height:170px"><svg viewBox="0 0 290 160" aria-hidden="true"><circle cx="209" cy="58" r="39" fill="var(--yellow)" fill-opacity=".14"/><circle cx="209" cy="58" r="53" fill="var(--yellow)" fill-opacity=".14"/><circle cx="209" cy="58" r="65" fill="var(--yellow)" fill-opacity=".14"/><circle cx="209" cy="58" r="27" fill="var(--yellow)"/><path d="M-10 128 Q75 29 180 144 V180 H-10 Z" fill="var(--green)"/><path d="M87 180 Q197 74 310 128 V180 Z" fill="var(--violet)"/></svg></div>
+  <p class="t-note" style="position:absolute; left:832px; top:580px; width:190px; text-align:left">Keeps lights</p>
+  <p class="t-note" style="position:absolute; left:420px; top:964px; width:240px; text-align:center">The glow</p>
+  <p class="t-label" style="position:absolute; left:740px; top:1190px; width:260px; text-align:left">Final frame</p>
+  <svg class="dg-arrows" width="1080" height="1350" role="img" aria-label="Two paths leave the scene: one goes through the bright pass and the blur, the other goes straight to the sum. Both meet in the final frame">
+    <defs>
+      <marker id="dg-tip" viewBox="0 0 32 32" markerWidth="32" markerHeight="32" markerUnits="userSpaceOnUse" refX="25" refY="16" orient="auto"><path class="dg-tip" d="M13 5 L25 16 L13 27"/></marker>
+    </defs>
+    <g marker-end="url(#dg-tip)">
+      <path d="M430 452.1 Q569 412.8 695.9 445.3"/>
+      <path d="M805 562 L805 635.9"/>
+      <path d="M805 867.1 L805 930.9"/>
+      <path d="M705.1 1026 Q530.1 991.9 352.4 1022.2"/>
+      <path d="M250 612 L250 925.7"/>
+      <path d="M270 1126 L270 1178 Q270 1214 306 1214 L405.9 1214"/>
+    </g>
+  </svg>
+</div>
+</body>
+</html>
